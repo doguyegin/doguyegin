@@ -6,7 +6,7 @@
 
 •⁠  ⁠💬 Ask me about React, NodeJs, Python.
 
-•⁠  ⁠👨🏻‍💼 I am currently working on Decentrahubs.
+•⁠  ⁠👨🏻‍💼 I am currently working on SehirApp.
 
 
 •⁠  ⁠📫 How to reach me *dogucanyegin81@gmail.com*
