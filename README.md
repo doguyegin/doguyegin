@@ -6,7 +6,7 @@
 
 •⁠  ⁠💬 Ask me about React, NodeJs, Python.
 
-•⁠  ⁠👨🏻‍💼 I am currently working on SehirApp.
+•⁠  ⁠👨🏻‍💼 I am currently working on DHMİ.
 
 
 •⁠  ⁠📫 How to reach me *dogucanyegin81@gmail.com*
