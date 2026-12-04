@@ -1,60 +1,173 @@
-<h1 align="center">Hi 👋,  I'm Doğu YEĞİN</h1>
-<h3 align="center">A passionate full stack developer from Turkey</h3>
-<p align="center"> <img align="right"  width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Coding" /> </p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=doguyegin&label=Profile%20views&color=0e75b6&style=flat" alt="doguyegin" /> </p>
+<h1 align="center">Hi 👋, I'm Doğucan YEĞİN</h1>
 
-•⁠  ⁠💬 Ask me about React, NodeJs, Python.
+<h3 align="center">
+Full Stack Software Engineer | Backend Systems | Cloud & DevOps
+</h3>
 
-•⁠  ⁠👨🏻‍💼 I am currently working on DHMİ.
-
-
-•⁠  ⁠📫 How to reach me *dogucanyegin81@gmail.com*
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/dogucan-yegin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="doguyegin" height="30" width="40" /></a>
-<a href="https://instagram.com/doguyegin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="doguyegin" height="30" width="40" /></a>
+<p align="center">
+  Building scalable software, distributed systems and real-world digital products.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=doguyegin&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  <a href="https://linkedin.com/in/dogucan-yegin/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://www.postman.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
+  <a href="mailto:dogucanyegin81@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.mongodb.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> 
-  </a> 
 </p>
 
+---
+
+## 👨‍💻 About Me
+
+I am a Computer Engineer and Full Stack Software Engineer with hands-on experience in designing, developing and deploying production-grade software systems.
+
+- 🛫 Currently working at **DHMİ — General Directorate of State Airports Authority, Türkiye**.
+- 🌐 Developing a nationwide **Flight Information Display System (FIDS)** designed to serve 41 airports.
+- 🚀 Founder of **Logitrix Software**, developing SaaS products and custom enterprise solutions.
+- ⚙️ Experienced in microservices, real-time applications, distributed systems and API integrations.
+- 🏗️ Passionate about software architecture, automation, performance and scalability.
+- 🌍 Open to international opportunities, remote work and relocation.
+
+---
+
+## 🚀 Featured Projects
+
+### ✈️ Flight Information Display System (FIDS)
+
+An airport flight information and centralized display management system designed for deployment across 41 airports in Türkiye.
+
+- Frontend architecture and development
+- Real-time flight information distribution
+- Centralized software deployment and version management
+- Remote monitoring and device management agents
+- QR-based mobile flight information access
+- Backend development and system integrations
+
+**Tech Stack:** Java, Spring Boot, Next.js, TypeScript, Node.js, Python, PostgreSQL, Redis, RabbitMQ, Docker
+
+### 📊 Dodo — CRM & ERP Platform
+
+An integrated enterprise management platform covering business operations from lead management to invoicing.
+
+- CRM and sales pipeline management
+- Inventory and production management
+- Financial operations and reporting
+- Order and shipment management
+- Third-party integrations
+
+**Tech Stack:** NestJS, Next.js, TypeScript, PostgreSQL
+
+### 📅 Randevum — Appointment Management SaaS
+
+A digital appointment management platform designed for service-based businesses.
+
+- Online appointment booking
+- Staff and calendar management
+- Automated SMS notifications and reminders
+- Business administration dashboard
+
+**Tech Stack:** Node.js, React, REST APIs
+
+### 💬 WhatsApp Business Automation
+
+A messaging automation platform designed for business communication and operational workflows.
+
+- WhatsApp Business API integration
+- Asynchronous message processing
+- Automated customer communication
+- Centralized management dashboard
+
+**Tech Stack:** NestJS, Next.js, TypeScript, Meta WhatsApp Business API
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,java,python,html,css"/>
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap"/>
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring"/>
+</p>
+
+### Databases & Messaging
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,rabbitmq"/>
+</p>
+
+### DevOps & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,ansible,git,github,githubactions"/>
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,idea,postman"/>
+</p>
+
+---
+
+## 🏗️ Engineering Expertise
+
+- Full Stack Application Development
+- Microservices Architecture
+- RESTful API Design & Integration
+- Real-Time Systems & WebSockets
+- Event-Driven Architecture
+- Database Design & Optimization
+- Distributed Systems
+- Containerization & Deployment Automation
+- Linux Server Administration
+- SaaS & Enterprise Software Development
+- AI & LLM Integrations
+
+---
+
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=doguyegin&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=doguyegin&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=doguyegin&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/dogucan-yegin/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:dogucanyegin81@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://logitrix.com.tr">
+    <img src="https://img.shields.io/badge/Logitrix-Software-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Building software that solves real-world problems.</i>
+</p>
